@@ -1,141 +1,193 @@
-import React, { useState, useRef, useEffect } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
-import emailjs from '@emailjs/browser';
-import { styles } from '../style';
-import { EarthCanvas } from './canvas';
-import SectionWrapper from '../hoc/SectionWrapper';
-import { slideIn } from '../utils/motion';
-import { ToastContainer, toast } from 'react-toastify';
-import 'react-toastify/dist/ReactToastify.css';
+import { FiMail, FiMapPin, FiSend, FiLinkedin, FiCheckCircle } from 'react-icons/fi';
+import { FaWhatsapp } from 'react-icons/fa';
+import cv from '../data/cv.json';
+import TiltCard from './TiltCard';
 
-const Contact = () => {
-  const formRef = useRef();
-  const [loading, setLoading] = useState(false);
-  const [form, setForm] = useState({
-    name: '',
-    email: '',
-    message: '',
-  });
-
-  // Mengambil environment variables
-  const [emailConfig, setEmailConfig] = useState({
-    serviceID: '',
-    templateID: '',
-    publicKey: '',
-  });
-
-  useEffect(() => {
-    setEmailConfig({
-      serviceID: import.meta.env.VITE_EMAILJS_SERVICE_ID,
-      templateID: import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-      publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
-    });
-  }, []);
-
-  const handleChange = (e) => {
-    const { name, value } = e.target;
-    setForm({ ...form, [name]: value });
-  };
+export default function Contact() {
+  const [form, setForm] = useState({ name: '', email: '', message: '' });
+  const [sent, setSent] = useState(false);
 
   const handleSubmit = (e) => {
     e.preventDefault();
-
-    if (!form.name || !form.email || !form.message) {
-      toast.error('Please fill in all fields.');
-      return;
-    }
-
-    setLoading(true);
-
-    emailjs
-      .send(
-        emailConfig.serviceID,
-        emailConfig.templateID,
-        {
-          from_name: form.name,
-          from_email: form.email,
-          to_email: form.email, // Email dikirim ke pengguna
-          message: form.message,
-        },
-        emailConfig.publicKey
-      )
-      .then(() => {
-        setLoading(false);
-        toast.success('✅ Your message has been sent successfully!');
-        setForm({ name: '', email: '', message: '' });
-      })
-      .catch((error) => {
-        setLoading(false);
-        toast.error('❌ Something went wrong. Please try again.');
-        console.error('EmailJS Error:', error);
-      });
+    // Kirim via WhatsApp dengan template pesan
+    const waText = `Hi Achmad,%0A%0AName: ${encodeURIComponent(form.name)}%0AEmail: ${encodeURIComponent(form.email)}%0A%0AMessage:%0A${encodeURIComponent(form.message)}`;
+    window.open(`${cv.profile.waLink}?text=${waText}`, '_blank');
+    setSent(true);
+    setTimeout(() => {
+      setSent(false);
+      setForm({ name: '', email: '', message: '' });
+    }, 3000);
   };
 
+  const waHref = `${cv.profile.waLink}?text=${encodeURIComponent(cv.profile.waMessage)}`;
+
+  const contactItems = [
+    {
+      icon: FaWhatsapp,
+      label: 'WhatsApp',
+      value: '+62 858-9319-1943',
+      href: waHref,
+      color: 'from-green-500 to-emerald-500',
+      hover: 'hover:bg-green-500/20',
+    },
+    {
+      icon: FiMail,
+      label: 'Email',
+      value: cv.profile.email,
+      href: `mailto:${cv.profile.email}`,
+      color: 'from-accent to-accent2',
+      hover: 'hover:bg-accent2/20',
+    },
+    {
+      icon: FiLinkedin,
+      label: 'LinkedIn',
+      value: 'achmad-fauzy',
+      href: cv.profile.linkedin,
+      color: 'from-blue-500 to-accent',
+      hover: 'hover:bg-blue-500/20',
+    },
+    {
+      icon: FiMapPin,
+      label: 'Location',
+      value: cv.profile.location,
+      href: null,
+      color: 'from-accent3 to-accent2',
+      hover: '',
+    },
+  ];
+
   return (
-    <div id='contact' className='xl:mt-12 xl:flex-row flex-col-reverse flex gap-10 overflow-hidden'>
-      <ToastContainer position='top-right' autoClose={3000} />
-      
-      <motion.div
-        variants={slideIn('left', 'tween', 0.2, 1)}
-        className='flex-[0.75] bg-black-100 p-8 rounded-2xl'
-      >
-        <p className={styles.sectionSubText}>Get in Touch</p>
-        <h3 className={styles.sectionHeadText}>Contact</h3>
+    <section id="contact" className="py-20 sm:py-28 relative">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="text-center mb-14 sm:mb-20"
+        >
+          <p className="text-accent text-sm font-semibold tracking-widest uppercase mb-3">
+            Contact
+          </p>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black font-display mb-4">
+            <span className="text-white">Let's </span>
+            <span className="text-gradient">Collaborate</span>
+          </h2>
+          <div className="w-24 h-1 bg-gradient-to-r from-accent via-accent2 to-accent3 mx-auto rounded-full" />
+          <p className="text-gray-400 mt-4 max-w-xl mx-auto text-sm sm:text-base">
+            Have a project or want to discuss an opportunity? Drop me a message — I reply within 24 hours.
+          </p>
+        </motion.div>
 
-        <form ref={formRef} onSubmit={handleSubmit} className='mt-12 flex flex-col gap-8'>
-          <label className='flex flex-col'>
-            <span className='text-white font-medium'>Your Name</span>
-            <input
-              type='text'
-              name='name'
-              value={form.name}
-              onChange={handleChange}
-              placeholder="What's your name?"
-              className='bg-tertiary py-4 px-6 placeholder:text-secondary text-white rounded-lg outline-none border-none font-medium'
-            />
-          </label>
-
-          <label className='flex flex-col'>
-            <span className='text-white font-medium'>Your Email</span>
-            <input
-              type='email'
-              name='email'
-              value={form.email}
-              onChange={handleChange}
-              placeholder="What's your email?"
-              className='bg-tertiary py-4 px-6 placeholder:text-secondary text-white rounded-lg outline-none border-none font-medium'
-            />
-          </label>
-
-          <label className='flex flex-col'>
-            <span className='text-white font-medium'>Your Message</span>
-            <textarea
-              rows='7'
-              name='message'
-              value={form.message}
-              onChange={handleChange}
-              placeholder="What do you want to say?"
-              className='bg-tertiary py-4 px-6 placeholder:text-secondary text-white rounded-lg outline-none border-none font-medium'
-            />
-          </label>
-
-          <button
-            type='submit'
-            className='bg-tertiary w-fit py-2 px-8 outline-none text-white font-bold shadow-md shadow-primary rounded-xl'
+        <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
+          {/* Info cards */}
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="space-y-4"
           >
-            {loading ? 'Sending...' : 'Send'}
-          </button>
-        </form>
-      </motion.div>
+            {contactItems.map((c, i) => {
+              const Wrapper = c.href ? 'a' : 'div';
+              return (
+                <TiltCard key={i} intensity={6} className="rounded-2xl">
+                  <Wrapper
+                    {...(c.href
+                      ? {
+                          href: c.href,
+                          target: c.href.startsWith('http') ? '_blank' : undefined,
+                          rel: 'noreferrer',
+                        }
+                      : {})}
+                    className={`glass-strong rounded-2xl p-5 flex items-center gap-4 ${c.hover} transition group`}
+                  >
+                    <div
+                      className={`w-12 h-12 rounded-xl bg-gradient-to-br ${c.color} flex items-center justify-center text-white flex-shrink-0 group-hover:scale-110 transition`}
+                    >
+                      <c.icon size={20} />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-xs text-gray-500 uppercase tracking-wider">
+                        {c.label}
+                      </p>
+                      <p className="text-white font-medium text-sm sm:text-base truncate">
+                        {c.value}
+                      </p>
+                    </div>
+                  </Wrapper>
+                </TiltCard>
+              );
+            })}
 
-      <motion.div
-        variants={slideIn('right', 'tween', 0.2, 1)}
-        className='xl:flex-1 xl:h-auto md:h-[550px] h-[350px]'
-      >
-        <EarthCanvas />
-      </motion.div>
-    </div>
+            <div className="hidden md:block glass-strong rounded-2xl p-5 relative overflow-hidden">
+              <div className="absolute -right-8 -bottom-8 w-32 h-32 rounded-full bg-gradient-to-br from-green-500 to-accent opacity-20 blur-2xl" />
+              <p className="text-sm text-gray-400 leading-relaxed relative">
+                Prefer instant chat? Tap the WhatsApp card above — it opens with a pre-filled message.
+                I am open to opportunities as Systems Analyst, Business Analyst, or Full Stack Developer.
+              </p>
+            </div>
+          </motion.div>
+
+          {/* Form */}
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+          >
+            <TiltCard intensity={5} className="rounded-3xl">
+              <form
+                onSubmit={handleSubmit}
+                className="glass-strong rounded-3xl p-6 sm:p-8 space-y-4"
+              >
+                <input
+                  type="text"
+                  placeholder="Your Name"
+                  required
+                  value={form.name}
+                  onChange={(e) => setForm({ ...form, name: e.target.value })}
+                  className="w-full px-4 py-3 rounded-xl bg-secondary/70 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/30 transition text-sm"
+                />
+                <input
+                  type="email"
+                  placeholder="Your Email"
+                  required
+                  value={form.email}
+                  onChange={(e) => setForm({ ...form, email: e.target.value })}
+                  className="w-full px-4 py-3 rounded-xl bg-secondary/70 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/30 transition text-sm"
+                />
+                <textarea
+                  rows="4"
+                  placeholder="Your Message"
+                  required
+                  value={form.message}
+                  onChange={(e) => setForm({ ...form, message: e.target.value })}
+                  className="w-full px-4 py-3 rounded-xl bg-secondary/70 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/30 transition resize-none text-sm"
+                />
+                <motion.button
+                  whileHover={{ scale: 1.02, y: -2 }}
+                  whileTap={{ scale: 0.98 }}
+                  type="submit"
+                  className="w-full py-3.5 rounded-xl bg-gradient-to-r from-green-500 via-emerald-500 to-teal-500 text-white font-semibold flex items-center justify-center gap-2 shadow-xl shadow-green-500/30 hover:shadow-green-500/50 transition"
+                >
+                  {sent ? (
+                    <>
+                      <FiCheckCircle /> Opening WhatsApp...
+                    </>
+                  ) : (
+                    <>
+                      <FaWhatsapp size={18} /> Send via WhatsApp
+                    </>
+                  )}
+                </motion.button>
+                <p className="text-[11px] text-gray-500 text-center">
+                  Form akan membuka WhatsApp dengan pesan terisi otomatis
+                </p>
+              </form>
+            </TiltCard>
+          </motion.div>
+        </div>
+      </div>
+    </section>
   );
-};
-
-export default SectionWrapper(Contact, 'contact');
+}

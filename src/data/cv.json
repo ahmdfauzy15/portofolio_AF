@@ -1,0 +1,338 @@
+{
+  "profile": {
+  "name": "Achmad Fauzy",
+  "role": "Systems & Business Analyst",
+  "role2": "Full Stack Developer",
+  "tagline": "I bridge business strategy and scalable technology, turning complex requirements into high-impact digital solutions that drive measurable results.",
+  "summary": "Results-driven Systems & Business Analyst and Full Stack Developer with 4+ years of experience aligning business objectives with scalable IT solutions. Proven track record at Otoritas Jasa Keuangan (OJK), CNN Indonesia, and Trisakti University — translating complex stakeholder requirements into robust technical specifications, building high-performance web applications, and integrating AI models to drive digital transformation and operational efficiency.",
+  "email": "ahfauzy15@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/achmad-fauzy-262878157/",
+  "whatsapp": "6285893191943",
+  "waLink": "https://wa.me/6285893191943",
+  "waMessage": "Hi Achmad, I found your portfolio and would like to connect.",
+  "location": "Jakarta, Indonesia",
+  "photo": "/profile.jpeg",
+  "portfolio": "#",
+  "github" : "https://github.com/ahmdfauzy15"
+},
+  "stats": [
+    { "label": "CGPA", "value": "3.76", "suffix": "/4.00" },
+    { "label": "Projects Delivered", "value": "10", "suffix": "+" },
+    { "label": "Years Experience", "value": "4", "suffix": "+" },
+    { "label": "Top Graduate", "value": "1", "suffix": "st" }
+  ],
+  "about": {
+    "heading": "An analyst who builds solutions",
+    "paragraphs": [
+      "I am a Systems & Business Analyst and Full Stack Developer who bridges the gap between business strategy and technical execution. I translate complex stakeholder requirements into solid, scalable technical specifications that engineering teams can actually build.",
+      "Currently at Otoritas Jasa Keuangan (OJK), I design the UI of the Integrated Reporting System with React.js and Tailwind CSS, conduct regulatory impact assessments, and build local AI solutions using LLM + RAG to harmonize business processes, all while maintaining enterprise-grade data confidentiality."
+    ],
+    "highlights": [
+      "User Requirement Documents (URD) & Technical Specifications",
+      "Full Stack: React.js, Next.js, Laravel, Tailwind CSS",
+      "AI Integration: LLM, RAG, NLP, Ollama",
+      "Enterprise IT Infrastructure & API Architecture",
+      "Regulatory Analysis & Impact Assessment (ANEV)"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Bachelor (S1) Informatics Engineering",
+      "school": "Trisakti University",
+      "period": "Aug 2021 - Jun 2025",
+      "gpa": "CGPA 3.76 / 4.00",
+      "achievements": [
+        "Full Scholarship recipient awarded for academic excellence",
+        "Top Graduate of the Informatics Department",
+        "Participated in HIBAH DIKTI Project & Faculty Project"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "System & Business Analyst",
+      "company": "Otoritas Jasa Keuangan",
+      "type": "Contract",
+      "period": "Nov 2025 - Present",
+      "location": "Jakarta, Indonesia",
+      "points": [
+        "Prepared comprehensive User Requirement Documents (URD) T.0.1 and T.1.1 as the primary reference for application development.",
+        "Designed and developed the UI of OJK's Integrated Reporting System (IRS) as a Single Gateway using React.js and Tailwind CSS.",
+        "Conducted regulatory analysis and impact assessment (ANEV) by mapping POJK and SEOJK regulations.",
+        "Translated complex business, regulatory, and reporting requirements into detailed technical specifications and functional specifications.",
+        "Developed a local AI solution using Large Language Models (LLM) and Retrieval-Augmented Generation (RAG) for business process harmonization.",
+        "Analyzed and improved the APOLO data structure for quarterly publication reporting modules (BUK, BUS & UUS).",
+        "Developed business and functional requirements for automation of reporting delay-day calculations.",
+        "Conducted end-to-end User Acceptance Testing (UAT) to validate consistency across data structures and web server implementations."
+      ]
+    },
+    {
+      "role": "IT Service Desk",
+      "company": "SD Guthrie Minamas Plantation",
+      "type": "Intern",
+      "period": "Aug 2025 - Nov 2025",
+      "location": "Indonesia",
+      "points": [
+        "Provided technical support by analyzing and troubleshooting IT issues related to hardware, software, and network connectivity.",
+        "Managed and resolved Microsoft Active Directory-related incidents including user account administration and access management.",
+        "Collaborated with external vendors including the Accenture team for IT infrastructure and security resolution.",
+        "Assisted in maintaining and enforcing IT security protocols and compliance.",
+        "Supported troubleshooting and maintenance of backend API servers."
+      ]
+    },
+    {
+      "role": "Full Stack Developer & AI Integration",
+      "company": "HaloSani Project — Trisakti University",
+      "type": "Project",
+      "period": "Aug 2024 - Jun 2025",
+      "location": "Jakarta, Indonesia",
+      "points": [
+        "Developed a modular and responsive frontend using React.js with Tailwind CSS.",
+        "Built a secure and scalable RESTful API using Laravel with JWT-based authentication.",
+        "Managed project deployment on servers using DevOps practices.",
+        "Designed and implemented OTP-based email authentication and password recovery via SMTP.",
+        "Integrated YouTube API and built real-time community chat using Laravel broadcasting.",
+        "Integrated AI chatbot using Ollama NLP model with 88% intent recognition accuracy."
+      ]
+    },
+    {
+      "role": "IT Research and Development",
+      "company": "CNN Indonesia",
+      "type": "Intern",
+      "period": "Feb 2024 - Jun 2024",
+      "location": "Jakarta, Indonesia",
+      "points": [
+        "Developed a responsive and interactive admin interface for the Boutique Arsa website using CodeIgniter.",
+        "Optimized communication efficiency by implementing background processes for SMTP email and WhatsApp notifications.",
+        "Engineered and deployed system architecture for the RAKERNAS KEMENKES event with a coupon lottery website.",
+        "Developed the IQRA application using the Ionic framework and deployed it to Google Play Store.",
+        "Created REST APIs for the CT ARSA event notification feature using cloud messaging.",
+        "Played a key role as system analyst & developer for the coupon lottery website at RAKERNAS KEMENKES."
+      ]
+    },
+    {
+      "role": "Capstone Project Leader — Data Analytics & Software Engineer",
+      "company": "RevoU",
+      "type": "Project",
+      "period": "Aug 2023 - Jan 2024",
+      "location": "Remote",
+      "points": [
+        "Obtained analysis results from raw data to produce actionable insights and recommendations.",
+        "Created RESTful API programs for post and get API to be fetched on the front end.",
+        "Coordinated the team regarding news portal requirements, organized web workflow, and distributed job desks.",
+        "Deployed backend using Railway and frontend using GitHub Pages.",
+        "Reduced hotel cancellation rate by 0.2% over 6 months through data analysis."
+      ]
+    },
+    {
+      "role": "Software Developer — Freelance",
+      "company": "Hibah DIKTI Project — Universitas Trisakti",
+      "type": "Project",
+      "period": "Mar 2022 - Dec 2022",
+      "location": "Jakarta, Indonesia",
+      "points": [
+        "Developed an Android-based digital handwriting recognition system for identity verification.",
+        "Implemented Support Vector Machine (SVM) for handwriting classification and Fisher Score feature selection.",
+        "Achieved best model accuracy of 56% through feature optimization and parameter tuning.",
+        "Improved UI design and application responsiveness."
+      ]
+    }
+  ],
+  "skills": {
+    "softSkills": [
+      "Teamwork",
+      "Leadership",
+      "Analytical Thinking",
+      "Adaptability",
+      "Public Speaking",
+      "Problem Solving",
+      "Remote Teamwork"
+    ],
+    "webProgramming": [
+      { "name": "React.js", "level": 90 },
+      { "name": "Next.js", "level": 85 },
+      { "name": "JavaScript (ES6+)", "level": 88 },
+      { "name": "Laravel", "level": 85 },
+      { "name": "CodeIgniter", "level": 80 },
+      { "name": "HTML & CSS3", "level": 92 },
+      { "name": "PHP", "level": 82 },
+      { "name": "Python", "level": 78 },
+      { "name": "Java", "level": 75 }
+    ],
+    "aiIntegration": [
+      { "name": "Natural Language Processing (NLP)", "level": 82 },
+      { "name": "Ollama Model", "level": 80 },
+      { "name": "LLM & RAG", "level": 85 }
+    ],
+    "database": [
+      "MySQL",
+      "MongoDB",
+      "PostgreSQL",
+      "Apache Kafka"
+    ],
+    "software": [
+      "Git",
+      "Vercel",
+      "Figma",
+      "Postman",
+      "Docker",
+      "Kubernetes",
+      "Visual Studio Code",
+      "Android Studio",
+      "Tableau",
+      "Google Colab",
+      "Jupyter Notebook",
+      "Microsoft Office"
+    ],
+    "android": [
+      "Java",
+      "Kotlin",
+      "TypeScript",
+      "SCSS",
+      "Ionic Framework"
+    ],
+    "dataAnalyst": [
+      "Python",
+      "R",
+      "Looker Studio"
+    ],
+    "languages": [
+      { "name": "Bahasa Indonesia", "level": "Native" },
+      { "name": "English", "level": "Fluent" }
+    ]
+  },
+  "projects": [
+    {
+      "title": "Integrated Reporting System (IRS)",
+      "subtitle": "OJK — Single Gateway for Regulatory Reporting",
+      "description": "Designed and developed the UI of OJK's Integrated Reporting System as a Single Gateway for regulatory reporting, integrating APOLO, e-Reporting, and SIPINA.",
+      "tags": ["React.js", "Tailwind CSS", "Business Analysis"],
+      "image": "/irspf.png",
+      "link": "https://login-irs-page.vercel.app/"
+    },
+    {
+      "title": "HaloSani Platform",
+      "subtitle": "Full Stack & AI Integration",
+      "description": "Modular responsive frontend with React.js, secure RESTful API with Laravel, real-time community chat, and AI chatbot using Ollama NLP with 88% intent accuracy.",
+      "tags": ["React.js", "Laravel", "Ollama NLP", "Tailwind CSS"],
+      "image": "/halosanipf.png",
+      "link": "https://halosani-frontend.vercel.app/"
+    },
+    {
+      "title": "Boutique Arsa Admin",
+      "subtitle": "CNN Indonesia — CodeIgniter",
+      "description": "Responsive admin interface for Boutique Arsa with SMTP email and WhatsApp notification background processes using CT Corp RESTful API.",
+      "tags": ["CodeIgniter", "REST API", "SMTP", "WhatsApp API"],
+      "image": "/arsapf.png",
+      "link": "https://drive.google.com/file/d/1JRgOsU4EkbonUDiVu1YjJLVKZ3FLbZQW/view"
+    },
+    {
+      "title": "IQRA Application",
+      "subtitle": "Ionic Framework — Google Play Store",
+      "description": "Developed the IQRA application using Ionic framework, deployed to Google Play Store with ongoing updates, bug fixes, and maintenance.",
+      "tags": ["Ionic", "TypeScript", "Android", "Play Store"],
+      "image": "/iqrapf.png",
+      "link": "https://drive.google.com/file/d/1JRgOsU4EkbonUDiVu1YjJLVKZ3FLbZQW/view"
+    },
+    {
+      "title": "NEWS Restfull API Website",
+      "subtitle": "Project Leader",
+      "description": "In this project, my team and I created the latest news website where this news uses HTML, CSS, JS, Node JS for the server and there is also Express JS for the API and we use the MySQL relational database.",
+      "tags": ["Node.js", "Express.js", "API"],
+      "image": "/msibpf.png",
+      "link": "https://linktr.ee/justaf"
+    },
+    {
+      "title": "University Project",
+      "subtitle": "Software Developer",
+      "description": "The following is an overview of projects within the university, both personally and with lecturers,like hibah dikti, personal project and faculty project, click the button below for further information.",
+      "tags": ["Android", "SVM", "Machine Learning", "Java"],
+      "image": "/uvpf.png",
+      "link": "http://sites.google.com/view/af-profile/my-official-project"
+    }
+  ],
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/achmad-fauzy-262878157/",
+  "email": "mailto:ahfauzy15@gmail.com",
+  "whatsapp": "https://wa.me/6285893191943",
+  "portfolio": "#"
+  },
+  "aiKnowledge": {
+    "greeting": "Hi, I'm Achmad Fauzy's AI assistant. Ask me anything about his experience, skills, projects, education, or how to contact him.",
+    "suggestions": [
+      "What is Achmad's current role?",
+      "What technologies does he use?",
+      "Tell me about his AI experience",
+      "How can I contact him?",
+      "What is his educational background?",
+      "Show me his best projects"
+    ],
+    "rules": [
+      {
+        "keywords": ["current role", "current job", "now", "working at", "ojk", "otoritas"],
+        "answer": "Achmad currently works at Otoritas Jasa Keuangan (OJK) as a System & Business Analyst (Contract, Nov 2025 – Present). He prepares User Requirement Documents (URD), designs the UI of OJK's Integrated Reporting System (IRS) with React.js & Tailwind CSS, conducts regulatory impact assessments (ANEV) on POJK/SEOJK, and builds a local AI solution using LLM + RAG for business process harmonization."
+      },
+      {
+        "keywords": ["experience", "career", "work history", "background"],
+        "answer": "Achmad has 4+ years of combined experience: (1) System & Business Analyst at OJK (Nov 2025–Present), (2) IT Service Desk Intern at SD Guthrie Minamas Plantation (Aug–Nov 2025), (3) Full Stack Developer & AI Integration for HaloSani Project at Trisakti University (Aug 2024–Jun 2025), (4) IT R&D Intern at CNN Indonesia (Feb–Jun 2024), (5) Capstone Project Leader at RevoU (Aug 2023–Jan 2024), and (6) Freelance Software Developer for Hibah DIKTI Project (Mar–Dec 2022)."
+      },
+      {
+  "keywords": ["whatsapp", "wa", "chat", "phone", "call", "contact"],
+  "answer": "You can reach Achmad via WhatsApp at https://wa.me/6285893191943 — click to chat directly. He typically responds within 24 hours. Other channels: Email ahfauzy15@gmail.com, LinkedIn https://www.linkedin.com/in/achmad-fauzy-262878157/."
+},
+      {
+        "keywords": ["skill", "tech", "stack", "technology", "tools", "programming"],
+        "answer": "Achmad's core stack: React.js (90%), Next.js (85%), JavaScript ES6+ (88%), Laravel (85%), CodeIgniter (80%), HTML & CSS3 (92%), PHP (82%), Python (78%), Java (75%). AI Integration: NLP (82%), Ollama (80%), LLM & RAG (85%). Databases: MySQL, MongoDB, PostgreSQL, Apache Kafka. Tools: Git, Vercel, Figma, Postman, Docker, Kubernetes, VS Code, Android Studio, Tableau, Google Colab, Jupyter Notebook. Android: Java, Kotlin, TypeScript, SCSS, Ionic. Data: Python, R, Looker Studio."
+      },
+      {
+        "keywords": ["ai", "artificial intelligence", "llm", "rag", "nlp", "ollama", "machine learning"],
+        "answer": "Achmad has hands-on AI experience: (1) Built a local AI solution using LLM + RAG at OJK for business process harmonization with data confidentiality, (2) Integrated an Ollama NLP chatbot with 88% intent recognition accuracy for HaloSani mental health platform, (3) Implemented SVM + Fisher Score for handwriting classification in the Hibah DIKTI Android project (56% best accuracy). He understands NLP, Retrieval-Augmented Generation, and local LLM deployment."
+      },
+      {
+        "keywords": ["project", "portfolio", "built", "created", "work"],
+        "answer": "Key projects: (1) OJK Integrated Reporting System — Single Gateway UI with React & Tailwind, (2) HaloSani Platform — Full Stack + AI chatbot (React, Laravel, Ollama NLP 88% accuracy), (3) Boutique Arsa Admin — CodeIgniter + WhatsApp/SMTP automation (CNN Indonesia), (4) IQRA App — Ionic, deployed to Google Play Store, (5) RAKERNAS KEMENKES Coupon Lottery — CodeIgniter 3 system architecture, (6) Digital Handwriting Security System — Android + SVM (Hibah DIKTI)."
+      },
+      {
+        "keywords": ["education", "university", "degree", "gpa", "study", "college", "trisakti"],
+        "answer": "Achmad graduated from Trisakti University with a Bachelor (S1) in Informatics Engineering (Aug 2021 – Jun 2025), CGPA 3.76/4.00. He was a Full Scholarship recipient, awarded Top Graduate of the Informatics Department, and participated in the HIBAH DIKTI Project & Faculty Project."
+      },
+      {
+        "keywords": ["contact", "email", "linkedin", "reach", "hire", "connect"],
+        "answer": "You can reach Achmad via: Email — ahfauzy15@gmail.com, LinkedIn — https://www.linkedin.com/in/achmad-fauzy-262878157/. He is based in Jakarta, Indonesia and is open to opportunities as Systems Analyst, Business Analyst, or Full Stack Developer. Typical response time: within 24 hours."
+      },
+      {
+        "keywords": ["ojk", "regulatory", "urd", "anev", "pojk", "seojk"],
+        "answer": "At OJK, Achmad prepares User Requirement Documents (URD T.0.1 & T.1.1), conducts regulatory analysis and impact assessment (ANEV) mapping POJK and SEOJK regulations including Proleg, translates regulatory requirements into technical specs, improves APOLO data structures for BUK/BUS/UUS reporting modules, and conducts end-to-end UAT."
+      },
+      {
+        "keywords": ["halosani", "chatbot", "mental health"],
+        "answer": "HaloSani is a mental health platform project where Achmad served as Full Stack Developer & AI Integration. He built the React.js + Tailwind frontend, Laravel RESTful API with JWT auth, OTP email authentication, real-time community chat via Laravel broadcasting, YouTube API integration, and an AI chatbot using Ollama NLP with 88% intent recognition accuracy."
+      },
+      {
+        "keywords": ["cnn", "cnn indonesia", "iqra", "boutique arsa", "rakernas"],
+        "answer": "At CNN Indonesia (IT R&D Intern, Feb–Jun 2024), Achmad developed the Boutique Arsa admin interface with CodeIgniter, implemented SMTP + WhatsApp notification background processes via CT Corp RESTful API, engineered the RAKERNAS KEMENKES coupon lottery website architecture, developed the IQRA Ionic app and deployed it to Google Play Store, and created REST APIs for CT ARSA event notifications."
+      },
+      {
+        "keywords": ["revo", "revou", "capstone", "data analytics"],
+        "answer": "At RevoU (Capstone Project Leader, Aug 2023 – Jan 2024), Achmad led a data analytics & software engineering project. He created RESTful APIs, coordinated team workflow, deployed backend on Railway and frontend on GitHub Pages, and reduced hotel cancellation rate by 0.2% over 6 months through data analysis."
+      },
+      {
+        "keywords": ["hibah", "dikti", "handwriting", "svm", "fisher"],
+        "answer": "In the Hibah DIKTI Project (Mar–Dec 2022), Achmad developed an Android-based digital handwriting recognition system for identity verification. He implemented Support Vector Machine (SVM) for classification and Fisher Score for feature selection, achieving 56% best model accuracy through optimization and parameter tuning."
+      },
+      {
+        "keywords": ["language", "english", "indonesian"],
+        "answer": "Achmad speaks Bahasa Indonesia (Native) and English (Fluent)."
+      },
+      {
+        "keywords": ["soft skill", "leadership", "teamwork"],
+        "answer": "Achmad's soft skills: Teamwork, Leadership, Analytical Thinking, Adaptability, Public Speaking, Problem Solving, and Remote Teamwork."
+      },
+      {
+        "keywords": ["stat", "cgpa", "gpa", "how many", "number"],
+        "answer": "Quick stats: CGPA 3.76/4.00, 10+ projects delivered, 4+ years experience, and 1st Top Graduate of the Informatics Department at Trisakti University."
+      }
+    ],
+    "fallback": "I can help with questions about Achmad's current role, experience, skills, AI work, projects, education, or contact info. Try asking: 'What is Achmad's current role?' or 'Tell me about his AI experience'."
+  }
+}
